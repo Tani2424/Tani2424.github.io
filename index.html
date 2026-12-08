@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Безрученко Татьяна — портфолио</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #000;
+            --dark-gray: #1a1a1a;
+            --gray: #333;
+            --light-gray: #f0f0f0;
+            --white: #fff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--gray);
+            line-height: 1.5;
+        }
+
+        section { text-align: center; }
+
+        .dark { background: var(--black); color: var(--white); }
+        .light { background: var(--white); color: var(--dark-gray); }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 10%; }
+
+        .accent { width: 100px; height: 3px; background: var(--gray); margin: 40px auto; }
+
+        /* Hero */
+        .hero { padding: 120px 10% 80px; }
+        h1 {
+            font-size: 4.5rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            margin-bottom: 30px;
+        }
+        .subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 60px; }
+
+        /* Навигация */
+        .nav {
+            display: flex;
+            justify-content: center;
+            gap: 70px;
+            margin-bottom: 80px;
+            flex-wrap: wrap;
+        }
+        .nav-item { display: flex; flex-direction: column; align-items: center; cursor: pointer; transition: transform 0.2s; }
+        .nav-item:hover { transform: scale(1.15); }
+        .icon {
+            width: 44px; height: 44px;
+            display: flex; align-items: center; justify-content: center;
+            background: var(--light-gray);
+            border: 1px solid var(--gray);
+            border-radius: 50%;
+            font-size: 24px;
+        }
+        .icon.dark { background: var(--black); border-color: var(--gray); color: var(--white); }
+        .nav-label { font-size: 0.85rem; margin-top: 14px; text-transform: uppercase; letter-spacing: 0.12em; opacity: 0.75; }
+
+        /* Обо мне */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .card.dark {
+            background: var(--dark-gray);
+            color: var(--white);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+        }
+        h2 { font-size: 2rem; margin-bottom: 16px; }
+
+        /* Портфолио: белые карточки на тёмном фоне */
+        .portfolio { padding: 140px 10% 100px; }
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+        }
+        .project {
+            width: 340px;
+            background: var(--white);
+            color: var(--dark-gray);
+            padding: 50px 40px;
+            border-radius: 18px;
+            text-align: left;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .project-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            letter-spacing: 0.04em;
+        }
+        .project-desc {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .colors { display: flex; gap: 18px; }
+        .color-box { width: 52px; height: 52px; border-radius: 12px; }
+        .c1 { background: #d4d4d4; }
+        .c2 { background: #2a2a2a; }
+        .c3 { background: #e8e8e8; }
+        .c4 { background: #1a1a1a; }
+        .c5 { background: #d0d0d0; }
+
+        /* Контакты */
+        .contacts { padding: 100px 10% 60px; }
+        .contact-item { margin-bottom: 28px; text-align: left; }
+        .contact-label { font-size: 0.75rem; text-transform: uppercase; opacity: 0.6; margin-bottom: 8px; }
+        a { color: var(--dark-gray); text-decoration: none; font-weight: 600; }
+        a:hover { text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            .nav { gap: 40px; font-size: 0.8rem; }
+            .project { width: 100%; max-width: 480px; padding: 35px 30px; }
+            .project-title { font-size: 1.3rem; }
+            section { padding: 80px 15%; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero light">
+        <div class="container">
+            <h1>Безрученко Татьяна</h1>
+            <p class="subtitle">Творчество · Рисование · Шахматы · Коллективные работы</p>
+            <div class="nav">
+                <div class="nav-item"><div class="icon dark">🎨</div><div class="nav-label">Обо мне</div><a href="#about">→</a></div>
+                <div class="nav-item"><div class="icon">♟️</div><div class="nav-label">Шахматы и искусство</div><a href="#about">→</a></div>
+                <div class="nav-item"><div class="icon dark">📦</div><div class="nav-label">Портфолио</div><a href="#portfolio">→</a></div>
+                <div class="nav-item"><div class="icon">✉️</div><div class="nav-label">Контакты</div><a href="#contacts">→</a></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="light">
+        <div class="container">
+            <h2>Чем я живу</h2>
+            <div class="accent"></div>
+            <div class="about-grid">
+                <div class="card">
+                    <h3>Творчество и рисование</h3>
+                    <p>Мне нравится создавать визуальные образы: рисовать от руки, экспериментировать с композицией и делать скетчи.</p>
+                </div>
+                <div class="card dark">
+                    <h3>Шахматы</h3>
+                    <p>Это стратегия и красота комбинаций. Люблю и играть, и превращать шахматные партии в арт-объекты.</p>
+                </div>
+                <div class="card">
+                    <h3>Коллективные работы</h3>
+                    <p>Самое интересное — когда несколько человек создают что-то вместе. Ценю диалог и общий результат.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio dark">
+        <div class="container">
+            <h2>Портфолио</h2>
+            <div class="accent"></div>
+            <div class="projects">
+                <div class="project">
+                    <div class="project-title">Серия иллюстраций «Ходы»</div>
+                    <div class="project-desc">Визуализация шахматных партий в виде художественных композиций.</div>
+                    <div class="colors"><div class="color-box c1"></div><div class="color-box c2"></div><div class="color-box c3"></div></div>
+                </div>
+                <div class="project">
+                    <div class="project-title">Дизайн обложки для школьного журнала</div>
+                    <div class="project-desc">Модульная сетка, контраст чёрного и белого, крупная типографика.</div>
+                    <div class="colors"><div class="color-box c4"></div><div class="color-box c3"></div><div class="color-box c4"></div></div>
+                </div>
+                <div class="project">
+                    <div class="project-title">Коллективный проект: инсталляция</div>
+                    <div class="project-desc">Работа в группе: форма, материал и взаимодействие со зрителями.</div>
+                    <div class="colors"><div class="color-box c5"></div><div class="color-box c5"></div><div class="color-box c5"></div></div>
+                </div>
+            </div>
+            <p style="margin-top:50px;font-size:0.85rem;opacity:0.7;">Замените текст и цветные блоки на реальные изображения и ссылки.</p>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts light">
+        <div class="container">
+            <h2>Связаться</h2>
+            <div class="accent"></div>
+            <div class="contacts">
+                <div class="contact-item">
+                    <div class="contact-label">Email</div>
+                    <a href="mailto:tatyana.bezruchenko@example.com">tatyana.bezruchenko@gmail.com</a>
+                </div><a href="https://t.me/your_username">@Tanitop24</a>
+                <div class="contact-item">
+                    <div class="contact-label">Telegram</div>
+                 
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                e.preventDefault();
+            });
+        });
+    </script>
+
+</body>
+</html>
